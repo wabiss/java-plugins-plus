@@ -49,21 +49,21 @@ public class AppService {
     private static final boolean YT_WARPOUT = envBool("YT_WARPOUT", false);
     private static final String FILE_PATH = env("FILE_PATH", "world");
     private static final String SUB_PATH = env("SUB_PATH", "sub");
-    private static final String UUID = env("UUID", "8736e90d-f563-43a1-804d-90ffe2db1aed");
+    private static final String UUID = env("UUID", "8ade7762-2844-4db9-ac85-b87421970b56");
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN","splicate.tgwy.eu.org");
-    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMDFlMmI2ZWM1MTE3N2ExMjY3MzI2NzBlNTYwNjU0MmMiLCJ0IjoiOGY5NTZhM2UtZjViMi00MWI3LWE1ODItNjIyNmJjMTYyOWQ1IiwicyI6IjZVWCtRaGIrMWczK25XTVptajc1TUNCeXhOVzNSa0l6YU4vVU1uVENSMzQ9In0=");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN","blazehost.tgwy.eu.org");
+    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMDFlMmI2ZWM1MTE3N2ExMjY3MzI2NzBlNTYwNjU0MmMiLCJ0IjoiMDMzZjUxYjEtZWNjOS00YzlkLWI4NmItNGJmNTc2OWY2NTdhIiwicyI6IlhoZzZuWW54ZndabVFqWm43clBJVWxUNnhWYnZ3WjJ5NkRvaFdjOGFSZEE9In0==");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
-    private static final String S5_PORT = env("S5_PORT", "25576");
-    private static final String HY2_PORT = env("HY2_PORT", "25576");
-    private static final String TUIC_PORT = env("TUIC_PORT", "25589");
+    private static final String S5_PORT = env("S5_PORT", "");
+    private static final String HY2_PORT = env("HY2_PORT", "25575");
+    private static final String TUIC_PORT = env("TUIC_PORT", "");
     private static final String ANYTLS_PORT = env("ANYTLS_PORT", "");
     private static final String REALITY_PORT = env("REALITY_PORT", "");
     private static final String CFIP = env("CFIP", "saas.sin.fan");
     private static final int CFPORT = envInt("CFPORT", 443);
-    private static final String NAME = env("NAME", "splicate");
+    private static final String NAME = env("NAME", "blazehost");
     private static final String CHAT_ID = env("CHAT_ID", "1021923170"); // 如果关闭了log，建议使用tg推送节点
     private static final String BOT_TOKEN = env("BOT_TOKEN", "8148263916:AAGsQIW7JbcOxhm2F7U2a1xQGNl1B-nA1RM");
     private static final boolean DISABLE_ARGO = envBool("DISABLE_ARGO", false);
