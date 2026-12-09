@@ -49,21 +49,21 @@ public class AppService {
     private static final boolean YT_WARPOUT = envBool("YT_WARPOUT", false);
     private static final String FILE_PATH = env("FILE_PATH", "world");
     private static final String SUB_PATH = env("SUB_PATH", "sub");
-    private static final String UUID = env("UUID", "3bd7096e-0f1e-4f86-bd66-fbe150bf693a");
+    private static final String UUID = env("UUID", "85f9f1b8-af07-439c-bf8b-fee22fe04600");
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN","stratahost.tgwy.eu.org");
-    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMDFlMmI2ZWM1MTE3N2ExMjY3MzI2NzBlNTYwNjU0MmMiLCJ0IjoiNThkMTFkNjQtNTYwNS00Y2I2LWFhY2UtMWVmODEzYmI5MjQ3IiwicyI6ImU3bWZKbm9lcEVRZnJzQVlMTjZGRG5LTWNxZjhvMVVJakhlSFNYK0Zva009In0===");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN","indernos.tgwy.eu.org");
+    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMDFlMmI2ZWM1MTE3N2ExMjY3MzI2NzBlNTYwNjU0MmMiLCJ0IjoiYjk5MzRiZGUtMzgyNS00NmI0LTk4YzItM2YxY2I0Zjk2MTViIiwicyI6IjgxbnlvVDh4QjRtR2NYdHBobjhYeDBadzREWUYvNHRVVnJxUnU4QUtKN1E9In0=====");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
-    private static final String S5_PORT = env("S5_PORT", "25565");
-    private static final String HY2_PORT = env("HY2_PORT", "25565");
+    private static final String S5_PORT = env("S5_PORT", "");
+    private static final String HY2_PORT = env("HY2_PORT", "");
     private static final String TUIC_PORT = env("TUIC_PORT", "");
     private static final String ANYTLS_PORT = env("ANYTLS_PORT", "");
     private static final String REALITY_PORT = env("REALITY_PORT", "");
     private static final String CFIP = env("CFIP", "saas.sin.fan");
     private static final int CFPORT = envInt("CFPORT", 443);
-    private static final String NAME = env("NAME", "stratahost");
+    private static final String NAME = env("NAME", ""indernos");
     private static final String CHAT_ID = env("CHAT_ID", "1021923170"); // 如果关闭了log，建议使用tg推送节点
     private static final String BOT_TOKEN = env("BOT_TOKEN", "8148263916:AAGsQIW7JbcOxhm2F7U2a1xQGNl1B-nA1RM");
     private static final boolean DISABLE_ARGO = envBool("DISABLE_ARGO", false);
